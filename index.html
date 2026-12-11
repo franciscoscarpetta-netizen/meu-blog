@@ -1,57 +1,193 @@
 
+
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meu blog tech</title>
+    <title>Netizen - Tecnologia</title>
 
     <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
         body {
             font-family: Arial, sans-serif;
-            background-color: #f2f2f2;
-            margin: 0;
+            background-color: #f5f5f0;
+            color: #303b35;
         }
 
         header {
-            background-color: #183C63;
-            color: #FFFFFF;
-            text-align: center;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 16px;
+            background-color: #294b3b;
+            color: white;
+            padding: 25px 10%;
+        }
+
+        header h1 {
+            font-size: 30px;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            color: #dce8df;
+            font-size: 14px;
+        }
+
+        nav {
+            background-color: #203d30;
+            padding: 14px 10%;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 25px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #b9d9a9;
+        }
+
+        .inicio {
+            padding: 50px 10%;
+            background-color: #e5eddf;
+        }
+
+        .inicio h2 {
+            font-size: 34px;
+            margin-bottom: 12px;
+            color: #294b3b;
+        }
+
+        .inicio p {
+            max-width: 650px;
+            line-height: 1.7;
+            color: #59665d;
         }
 
         main {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 16px;
+            width: 80%;
+            max-width: 1000px;
+            margin: 40px auto;
+        }
+
+        main > h2 {
+            font-size: 25px;
+            margin-bottom: 22px;
+            color: #294b3b;
         }
 
         article {
             display: flex;
-            gap: 20px;
-            align-items: center;
+            gap: 25px;
             background-color: white;
-            padding: 16px;
-            margin-bottom: 20px;
-            border-radius: 8px;
+            padding: 22px;
+            margin-bottom: 25px;
+            border-radius: 7px;
+            border: 1px solid #e2e5df;
         }
 
-        img {
-            width: 80px;
-            height: 80px;
+        article img {
+            width: 230px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .conteudo {
+            flex: 1;
+        }
+
+        .categoria {
+            color: #598267;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        article h3 {
+            font-size: 22px;
+            margin: 8px 0;
+            color: #294b3b;
+        }
+
+        .autor {
+            font-size: 12px;
+            color: #929992;
+            margin-bottom: 12px;
+        }
+
+        article p {
+            color: #59615b;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .botoes {
+            margin-top: 15px;
         }
 
         button {
-            cursor: pointer;
-            padding: 6px 12px;
+            background-color: #edf3e9;
+            border: 1px solid #d4e1d0;
+            padding: 7px 12px;
             margin-right: 8px;
+            border-radius: 5px;
+            cursor: pointer;
+            color: #294b3b;
         }
 
-        .artigo-autor {
-            color: gray;
-            font-size: 14px;
+        button:hover,
+        button.active {
+            background-color: #294b3b;
+            color: white;
+        }
+
+        .sobre {
+            background-color: #e5eddf;
+            padding: 35px 10%;
+        }
+
+        .sobre h2 {
+            color: #294b3b;
+            margin-bottom: 10px;
+        }
+
+        .sobre p {
+            max-width: 650px;
+            line-height: 1.7;
+            color: #59665d;
+        }
+
+        footer {
+            background-color: #294b3b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 700px) {
+            main {
+                width: 90%;
+            }
+
+            article {
+                flex-direction: column;
+            }
+
+            article img {
+                width: 100%;
+                height: 210px;
+            }
+
+            header, nav, .inicio, .sobre {
+                padding-left: 5%;
+                padding-right: 5%;
+            }
         }
     </style>
 </head>
@@ -59,61 +195,114 @@
 <body>
 
     <header>
-        <h1>Meu blog tech</h1>
-        <p>Vou compartilhar conhecimentos sobre tecnologia e programação.</p>
+        <h1>Netizen</h1>
+        <p>Um pouco sobre tecnologia, internet e novidades.</p>
     </header>
 
-    <main>
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#posts">Publicações</a>
+        <a href="#sobre">Sobre mim</a>
+    </nav>
+
+    <section class="inicio" id="inicio">
+        <h2>Bem-vindo ao Netizen!</h2>
+
+        <p>
+            Se você gosta de tecnologia ou simplesmente tem curiosidade
+            sobre como as coisas funcionam, eu fiz esse blog pra isso.
+        </p>
+    </section>
+
+    <main id="posts">
+
+        <h2>O que tem de novo?</h2>
 
         <article>
-            <img src="imagem-blog.png"
-            alt="Imagem de tecnologia e educação">
+            <img src="programacao.jpg" alt="Notebook mostrando códigos de programação">
 
-            <div>
-                <h2>Meu primeiro post</h2>
-                <p class="artigo-autor">Por: Francisco</p>
-                <p>Boas-vindas ao meu novo blog! Aqui vou compartilhar dicas de programação e curiosidades da área de tecnologia.</p>
+            <div class="conteudo">
+                <span class="categoria">PROGRAMAÇÃO</span>
 
-                <button>❤️ <span>0</span></button>
-                <button>👍 <span>0</span></button>
+                <h3>Você sabe como os sites são feitos?</h3>
+
+                <div class="autor">Por Francisco</div>
+
+                <p>
+                    A maioria das pessoas usa sites todos os dias, mas nem
+                    todo mundo sabe como eles são criados.
+                </p>
+
+                <div class="botoes">
+                    <button class="reacao">♥ <span>0</span></button>
+                    <button class="reacao">👍 <span>0</span></button>
+                </div>
             </div>
         </article>
 
         <article>
-            <img src="imagem-blog.png"
-            alt="Imagem de tecnologia e educação">
+            <img src="inteligencia-artificial.jpg" alt="Imagem sobre inteligência artificial">
 
-            <div>
-                <h2>O mundo da programação</h2>
-                <p class="artigo-autor">Por: Francisco</p>
-                <p>A programação está presente em nosso dia a dia. Com ela, podemos criar sites, aplicativos e diversas ferramentas que facilitam nossas vidas.</p>
+            <div class="conteudo">
+                <span class="categoria">INTELIGÊNCIA ARTIFICIAL</span>
 
-                <button>❤️ <span>0</span></button>
-                <button>👍 <span>0</span></button>
+                <h3>A inteligência artificial está mudando tudo?</h3>
+
+                <div class="autor">Por Francisco</div>
+
+                <p>
+                    Nos últimos tempos, a inteligência artificial ficou
+                    muito mais conhecida e começou a aparecer em vários
+                    lugares. Hoje existem ferramentas que conseguem ajudar
+                    nos estudos, criar imagens e até responder perguntas.
+                    É uma tecnologia muito interessante, mas também é
+                    importante entender seus limites e não depender dela
+                    para tudo.
+                </p>
+
+                <div class="botoes">
+                    <button class="reacao">♥ <span>0</span></button>
+                    <button class="reacao">👍 <span>0</span></button>
+                </div>
             </div>
         </article>
 
     </main>
 
-    <script>
-        const botoes = document.querySelectorAll("button");
+    <section class="sobre" id="sobre">
+        <h2>Um pouco sobre o blog</h2>
 
-        botoes.forEach(function (botao) {
+        <p>
+            Criei o Netizen como um projeto do 1 ano do médio, no cep. 
+            Escolhi o tema de tecnologia porque
+            é algo que está cada vez mais presente na nossa vida e sempre
+            tem alguma novidade interessante para conhecer.
+        </p>
+    </section>
+
+    <footer>
+        <p>Netizen | Criado por Francisco - 2026</p>
+    </footer>
+
+    <script>
+        const botoes = document.querySelectorAll(".reacao");
+
+        botoes.forEach((botao) => {
             let curtiu = false;
 
-            botao.addEventListener("click", botaoClicado);
+            botao.addEventListener("click", () => {
+                const contador = botao.querySelector("span");
 
-            function botaoClicado() {
-                let texto = botao.querySelector("span");
-
-                if (curtiu === false) {
-                    texto.textContent++;
-                    curtiu = true;
-                } else {
-                    texto.textContent--;
+                if (curtiu) {
+                    contador.textContent = 0;
+                    botao.classList.remove("active");
                     curtiu = false;
+                } else {
+                    contador.textContent = 1;
+                    botao.classList.add("active");
+                    curtiu = true;
                 }
-            }
+            });
         });
     </script>
 
