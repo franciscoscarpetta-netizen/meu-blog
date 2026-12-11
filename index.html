@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -9,6 +10,7 @@
         body {
             font-family: Arial, sans-serif;
             background-color: #f2f2f2;
+            margin: 0;
         }
 
         header {
@@ -26,29 +28,94 @@
             padding: 16px;
         }
 
+        article {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            background-color: white;
+            padding: 16px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
         img {
             width: 80px;
             height: 80px;
+        }
+
+        button {
+            cursor: pointer;
+            padding: 6px 12px;
+            margin-right: 8px;
+        }
+
+        .artigo-autor {
+            color: gray;
+            font-size: 14px;
         }
     </style>
 </head>
 
 <body>
+
     <header>
         <h1>Meu blog tech</h1>
         <p>Vou compartilhar conhecimentos sobre tecnologia e programação.</p>
     </header>
 
     <main>
-        <img src="imagem-blog.png"
 
-        <h2>Meu primeiro post</h2>
-        <p>Por: Francisco Celestino Zanette Scarpetta</p>
+        <article>
+            <img src="imagem-blog.png"
+            alt="Imagem de tecnologia e educação">
 
-        <p>
-            Seja bem-vindo ao meu blog! Aqui vou compartilhar conhecimentos,
-            novidades e curiosidades sobre tecnologia e programação.
-        </p>
+            <div>
+                <h2>Meu primeiro post</h2>
+                <p class="artigo-autor">Por: Francisco</p>
+                <p>Boas-vindas ao meu novo blog! Aqui vou compartilhar dicas de programação e curiosidades da área de tecnologia.</p>
+
+                <button>❤️ <span>0</span></button>
+                <button>👍 <span>0</span></button>
+            </div>
+        </article>
+
+        <article>
+            <img src="imagem-blog.png"
+            alt="Imagem de tecnologia e educação">
+
+            <div>
+                <h2>O mundo da programação</h2>
+                <p class="artigo-autor">Por: Francisco</p>
+                <p>A programação está presente em nosso dia a dia. Com ela, podemos criar sites, aplicativos e diversas ferramentas que facilitam nossas vidas.</p>
+
+                <button>❤️ <span>0</span></button>
+                <button>👍 <span>0</span></button>
+            </div>
+        </article>
+
     </main>
+
+    <script>
+        const botoes = document.querySelectorAll("button");
+
+        botoes.forEach(function (botao) {
+            let curtiu = false;
+
+            botao.addEventListener("click", botaoClicado);
+
+            function botaoClicado() {
+                let texto = botao.querySelector("span");
+
+                if (curtiu === false) {
+                    texto.textContent++;
+                    curtiu = true;
+                } else {
+                    texto.textContent--;
+                    curtiu = false;
+                }
+            }
+        });
+    </script>
+
 </body>
 </html>
